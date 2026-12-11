@@ -1,0 +1,16 @@
+{
+	"name": "yashkamaldfproject",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "fe853239-2c14-4c35-ba85-d4aae26b97cc",
+		"tenantId": "33a0aff2-c041-4acd-a0d3-7dd8f22ed26b"
+	}
+}
